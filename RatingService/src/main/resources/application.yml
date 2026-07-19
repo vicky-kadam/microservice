@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/microratingservice
     username: postgres
-    password:
+    password: "08042003"
     driver-class-name: org.postgresql.Driver
 
   jpa:
